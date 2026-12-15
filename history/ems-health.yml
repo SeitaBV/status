@@ -1,7 +1,7 @@
 url: https://ems.seita.energy/api/v3_0/health/ready
 status: up
 code: 200
-responseTime: 633
-lastUpdated: 2026-12-14T10:30:03.526Z
+responseTime: 684
+lastUpdated: 2026-12-15T16:24:57.451Z
 startTime: 2026-04-22T16:51:51.254Z
 generator: Upptime <https://github.com/upptime/upptime>
